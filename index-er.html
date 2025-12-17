@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="er" dir="rtl" >
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Horizons of the Ocean</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  
+
+  <!-- Favicons -->
+  <link href="assets/img/logo2.jpg" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Font For Title -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+  <!-- Font For Text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center" style="direction:ltr;">
+      
+      <a class="btn-getstarted" href="index.html#hero">EN</a>
+
+      <a class="btn-getstarted" href="index-er.html#pricing">احصل على عرض السعر</a>
+
+
+      <nav id="navmenu" class="navmenu" style="margin: 1% 1% 1% 15%;">
+        <ul>
+          <li><a href="index-er.html#contact" class="nav-link" data-bg="assets/img/sea-morocco.png">اتصل بنا</a></li>
+          <li><a href="index-er.html#pricing" class="nav-link" data-bg="assets/img/sea-intheafternoon.png">السعر</a></li>
+          <li class="dropdown"><a href="index-er.html#news" class="nav-link" data-bg="assets/img/sea-noon.png"><i class="bi bi-chevron-down toggle-dropdown"></i><span>الأخبار</span> </a>
+            <ul>
+              <li><a href="index-er.html#companynews">أخبار الشركة  </a></li>
+              
+            </li>
+            <li><a href="index-er.html#industrydevelopments">تطورات الصناعة</a></li>
+            <li><a href="index-er.html#usefularticles">مقالات مفيدة</a></li>
+          </ul>
+        </li>
+        <li><a href="index-er.html#services" class="nav-link" data-bg="assets/img/sea-duha.png">خدمتنا</a></li>
+        <li><a href="index-er.html#features" class="nav-link" data-bg="assets/img/sea-sunrise.png">مميزتنا</a></li>
+        <li><a href="index-er.html#about" class="nav-link" data-bg="assets/img/sea-dawn.png">من نحن</a></li>
+
+          <li><a href="index-er.html#hero" class="active nav-link" data-bg="assets/img/home.png">الرئيسية</a></li>
+          
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+     
+      <a href="index-er.html" class="logo d-flex align-items-center me-auto" style="margin: 0% 0% 0% 3%;">
+        <h1 class="sitename" >آفاق المحيط</h1>
+        <img src="assets/img/logo1.jpg" alt="" >
+
+      </a>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="hero-bg">
+      </div>
+      <div class="container text-center">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+          <h1 data-aos="fade-up">مرحبًا بك في  <span> آفاق جديدة في عالم الشحن
+          </span></h1>
+          <img id="hero-img" src="assets/img/majesty.png" class="img-fluid hero-img" alt="" data-aos="zoom-out" data-aos-delay="300">
+        </div>
+      </div>
+    </section>
+    
+    <!-- إضافة رابط للملف JavaScript -->
+    <script>
+      
+      const images = [
+  'assets/img/majesty.png',
+  'assets/img/port-cranes.png',
+  'assets/img/transportation-shipments.png'
+];
+
+let currentIndex = 0;
+
+function changeImage() {
+  const heroImg = document.getElementById('hero-img');
+  currentIndex = (currentIndex + 1) % images.length; // Increment index and loop back to 0
+  heroImg.src = images[currentIndex]; // Change the image source
+}
+
+// Change image every 5 seconds
+setInterval(changeImage, 2000);
+    
+    </script>
+    <!-- /Hero Section -->
+
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p class="who-we-are">من نحن</p>
+            <h3>مع آفاق المحيط، تصل شحنتك إلى وجهتها بأمان وسرعة.</h3>
+            <p class="fst-italic short-text">
+              في عالم لا يتوقف عن الحركة، حيث تعمل التجارة البحرية كشريان حياة للاقتصاد العالمي، تأتي "أوشن هورايزونز" كقوة دافعة وراء تدفق البضائع بسلاسة وكفاءة.
+نحن شركة متخصصة في الشحن البحري والتفريغ ووكالات الشحن، ونقدم حلول لوجستية متكاملة تدعم قطاع النقل البحري وتساعد الشركات على تحقيق أهدافها بسلاسة.
+مع خبرة واسعة وفريق عمل محترف وشراكات استراتيجية، نضمن سلاسة العمليات وسرعة التنفيذ وأعلى معايير السلامة والجودة.
+            </p>
+            <p class="our-vision">رؤيتنا </p>
+            <p class="fst-italic long-text" style="display: none;">
+              أن نكون الاسم الرائد في مجال الخدمات اللوجستية البحرية من خلال توفير حلول شحن وتفريغ مبتكرة وموثوقة وفعالة تلبي احتياجات العملاء محليًا ودوليًا، مع الالتزام الكامل بالجودة والتحسين المستمر.
+            </p>
+            <p class="our-mission  long-text" style="display: none;">رسالتنا </p>
+            <p class="fst-italic  long-text" style="display: none;">
+              نحن نؤمن بأن الخدمات اللوجستية الفعالة هي أساس نجاح الأعمال، ولهذا السبب فإننا نكرس جهودنا لتوفير خدمات الشحن والتفريغ والوكالات البحرية عالية الجودة التي تضمن لك:            </p>
+            <ul class=" long-text" style="display: none;">
+              <li><i class="bi bi-check-circle"></i> <span>سرعة في الإنجاز لتقليل وقت الانتظار وزيادة كفاءة سلاسل التوريد.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span> خفض التكاليف عبر حلول اقتصادية تناسب جميع احتياجات الشحن.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span>أعلى معايير السلامة والدقة للحفاظ على البضائع وضمان وصولها بأمان وفي الوقت المحدد.</span></li>
+            </ul>
+            <p class="our-values  long-text" style="display: none;">قيمنا </p>
+            <ul class=" long-text" style="display: none;">
+              <li><i class="bi bi-check-circle"></i> <span> الاحترافية – نقدم خدمات بمعايير عالمية لضمان رضا العملاء.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span> الكفاءة –  نستخدم أحدث التقنيات لضمان سرعة ودقة العمليات.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span> السلامة –  نلتزم بالإجراءات الصارمة لضمان أمن البضائع.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span> الشفافية – نؤمن بأن المعلومات الدقيقة تمنح العملاء ثقة أكبر.</span></li>
+              <li><i class="bi bi-check-circle"></i> <span> الاستدامة – </span> نعمل بأساليب صديقة للبيئة للحفاظ على استدامة عملياتنا.</li>
+            </ul>
+
+            <a href="#" class="read-more" onclick="toggleReadMore(event)"><span>اقرأ المزيد </span><i class="bi bi-arrow-right"></i></a>
+      </div>
+
+      <div class="col-lg-6 about-images" data-aos="fade-up" data-aos-delay="200">
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <img src="assets/img/4.png" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-6">
+            <div class="row gy-4">
+              <div class="col-lg-12">
+                <img src="assets/img/1.png" class="img-fluid" alt="">
+              </div>
+              <div class="col-lg-12">
+                <img src="assets/img/2.png" class="img-fluid" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function toggleReadMore(event) {
+    event.preventDefault();
+    const longTextElements = document.querySelectorAll('.long-text');
+    longTextElements.forEach(element => {
+      element.style.display = (element.style.display === 'none' || element.style.display === '') ? 'block' : 'none';
+    });
+    const readMoreButton = event.currentTarget;
+    readMoreButton.textContent = readMoreButton.textContent.includes('اقرأ المزيد') ? 'اقرأ أقل' : 'Read More';
+  }
+</script>
+<!-- /About Section -->
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section light-background">
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+         
+          <div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item d-flex">
+              <div class="icon flex-shrink-0" ><i class="bi bi-bar-chart"></i></div>
+              <div style="padding-right: 1rem;">
+                <h4 class="title"><a href="#" class="stretched-link">تأسيس الشركة</a></h4>
+                <p class="description">شركة آفاق المحيط هي أول شركة بحرية تأسست في الجمهورية اليمنية حيث تأسست في عام 1990م. </p>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Featured Services Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="row gy-4">
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-1.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-2.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-3.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-4.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-5.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+          <div class="col-xl-2 col-md-3 col-6 client-logo">
+            <img src="assets/img/clients/client-6.png" class="img-fluid" alt="">
+          </div><!-- End Client Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+      <!-- عنوان القسم -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>الميزات</h2>
+        <p>لماذا تختار 'الآفاق المحيط'؟</p>
+      </div><!-- نهاية عنوان القسم -->
+    
+      <div class="container">
+        <div class="row justify-content-between">
+    
+          <div class="col-lg-5 d-flex align-items-center">
+    
+            <ul class="nav nav-tabs" data-aos="fade-up" data-aos-delay="100">
+              <li class="nav-item">
+                <a class="nav-link active" data-bs-toggle="tab" data-bs-target="#features-tab-1">
+                  <i class="bi bi-speedometer"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>السرعة والدقة في التنفيذ لضمان تسليم الشحنات في الوقت المحدد.</p>
+                  </div>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-2">
+                  <i class="bi bi-tag"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>أسعار تنافسية مع الحفاظ على جودة الخدمات.</p>
+                  </div>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-3">
+                  <i class="bi bi-person-check"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>دعم فني متواصل لضمان رضا العملاء واستمرارية العمليات.</p>
+                  </div>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-4">
+                  <i class="bi bi-building"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>شراكات دولية قوية مع كبرى شركات النقل والموانئ حول العالم.</p>
+                  </div>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-5">
+                  <i class="bi bi-briefcase"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>خبرة طويلة في قطاع الخدمات اللوجستية البحرية.</p>
+                  </div>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-6">
+                  <i class="bi bi-globe"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>شبكة شحن واسعة محلياً ودولياً.</p>
+                  </div>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-7">
+                  <i class="bi bi-clipboard-check"></i>
+                  <div style="padding-right: 1rem;">
+                    <p>تقنيات متطورة لمتابعة الشحنات وضمان سرعة الإنجاز.</p>
+                  </div>
+                </a>
+              </li>
+            </ul><!-- نهاية قائمة التبويبات -->
+    
+          </div>
+    
+          <div class="col-lg-6">
+    
+            <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+              <div class="tab-pane fade active show" id="features-tab-1">
+                <img src="assets/img/tabs-1.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+    
+              <div class="tab-pane fade" id="features-tab-2">
+                <img src="assets/img/tabs-2.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+    
+              <div class="tab-pane fade" id="features-tab-3">
+                <img src="assets/img/tabs-3.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+    
+              <div class="tab-pane fade" id="features-tab-4">
+                <img src="assets/img/tabs-4.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+    
+              <div class="tab-pane fade" id="features-tab-5">
+                <img src="assets/img/tabs-5.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+    
+              <div class="tab-pane fade" id="features-tab-6">
+                <img src="assets/img/tabs-6.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+    
+              <div class="tab-pane fade" id="features-tab-7">
+                <img src="assets/img/tabs-7.png" alt="" class="img-fluid">
+              </div><!-- نهاية محتوى التبويب -->
+            </div><!-- نهاية محتوى التبويبات -->
+    
+          </div>
+    
+        </div>
+    
+      </div>
+    
+    </section><!-- نهاية قسم الميزات -->
+    <!-- /Features Section -->
+
+    <!-- Features Details Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>خدماتنا</h2>
+        <p>تقدم شركة الآفاق المحيط العديد من الخدمات الرائعة."</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row g-5">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100" >
+            <div class="service-item item-cyan position-relative" >
+              <i class="bi bi-box icon"></i>
+              <div style="padding-right: 1rem;">
+                <h3>للشحن البحري</h3>
+                <p>نقل الحاويات والبضائع السائبة والمعدات الثقيلة من خلال شبكة شحن متكاملة</p>
+                <a href="#" class="read-more stretched-link">أعرف أكثر <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item item-orange position-relative">
+              <i class="bi bi-truck icon"></i>
+              <div style="padding-right: 1rem;">
+                <h3>التفريغ والمناولة </h3>
+                <p> تحميل وتفريغ البضائع بأحدث المعدات وفق أعلى معايير السلامة.</p>
+                <a href="#" class="read-more stretched-link">أعرف أكثر <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item item-teal position-relative">
+              <i class="bi bi-map icon"></i>
+              <div style="padding-right: 1rem;">
+                <h3>لتوكيلات الملاحية</h3>
+                <p>دعم شامل للسفن في الموانئ، من التزويد بالخدمات إلى إنهاء الإجراءات.</p>
+                <a href="#" class="read-more stretched-link">أعرف أكثر <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item item-red position-relative">
+              <i class="bi bi-file-earmark-text icon"></i>
+              <div style="padding-right: 1rem;">
+                <h3>التخليص الجمركي</h3>
+                <p> تسريع عمليات الاستيراد والتصدير لتجنب التأخيرات والعوائق اللوجستية.</p>
+                <a href="#" class="read-more stretched-link">أعرف أكثر <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item item-indigo position-relative">
+              <i class="bi bi-building icon"></i>
+              <div style="padding-right: 1rem;">
+                <h3>لتخزين والتوزيع</h3>
+                <p> حلول تخزين آمنة وفعالة لتلبية احتياجات العملاء المختلفة.</p>
+                <a href="#" class="read-more stretched-link">أعرف أكثر <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+     <!-- News Section -->
+ <section id="news" class="news section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>الأخبار</h2>
+    <p>المدونة / الأخبار </p>
+  </div><!-- End Section Title -->
+
+  <section id="features-details" class="features-details section">
+
+    <div class="container">
+
+      <div class="row gy-4 justify-content-between features-item" id="companynews">
+
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <img src="assets/img/features-1.png" class="img-fluid" alt="">
+        </div>
+
+        <div class="col-lg-5 d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="content">
+            <h3>أخبار الشركة </h3>
+            <p>
+              تسعى شركتنا دائمًا إلى تحقيق الابتكار والنمو في سوق تنافسي. مؤخرًا، أطلقنا منتجًا جديدًا يهدف إلى تلبية احتياجات عملائنا بشكل أفضل، حيث تم تصميمه باستخدام أحدث التقنيات. كما قمنا بتوسيع عملياتنا بفتح فرع جديد في مدينة استراتيجية، مما سيمكننا من تقديم خدمات أسرع وأكثر كفاءة.
+
+              في إطار شراكاتنا، أبرمنا اتفاقية تعاون مع شركات رائدة لتعزيز قدراتنا التنافسية. نؤمن أيضًا بأهمية المسؤولية الاجتماعية، وقد نظمنا حملة للتبرع بالدم لدعم المجتمع المحلي.
+              
+              رؤيتنا المستقبلية تركز على الابتكار والتوسع، حيث نعمل على تطوير تقنيات جديدة لتحسين كفاءة العمليات. نحن ملتزمون بتقديم منتجات وخدمات متميزة تعزز من رضا عملائنا.
+            </p>
+            <a href="#" class="btn more-btn">أعرف أكثر</a>
+          </div>
+        </div>
+
+      </div><!-- Features Item -->
+
+      <div class="row gy-4 justify-content-between features-item" id="industrydevelopments">
+
+        <div class="col-lg-5 d-flex align-items-center order-2 order-lg-1" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="content">
+            <h3>تطورات الصناعة </h3>
+            <p>
+
+              تشهد الصناعة البحرية تطورات ملحوظة في السنوات الأخيرة، مدفوعة بالتقدم التكنولوجي والاهتمام المتزايد بالاستدامة. تعتمد الشركات البحرية الآن على تقنيات متطورة مثل الذكاء الاصطناعي لتحسين عمليات الشحن والتخزين، مما يزيد من الكفاءة ويقلل التكاليف.
+
+              كما تركز الشركات على استخدام سفن صديقة للبيئة، مما يساهم في تقليل الانبعاثات الكربونية. التحول نحو الطاقة المتجددة، مثل استخدام الغاز الطبيعي المسال، أصبح خيارًا شائعًا لتحسين الأداء البيئي.
+              
+              تتجه الصناعة أيضًا نحو تعزيز سلاسل الإمداد المحلية، مما يساعد على تقليل الاعتماد على النقل الدولي. هذه التطورات تفتح آفاقًا جديدة للنمو والابتكار في القطاع البحري، مما يعزز قدرة الشركات             </p>
+              <ul>
+                <li><i class="bi bi-gear flex-shrink-0" style="padding-left: 1rem;"></i> تطبيق تقنيات الذكاء الاصطناعي لتحسين كفاءة الشحن.</li>
+                <li><i class="bi bi-skip-start-fill  flex-shrink-0" style="padding-left: 1rem;"></i> استخدام سفن صديقة للبيئة لتقليل الانبعاثات.</li>
+                <li><i class="bi bi-arrow-repeat flex-shrink-0" style="padding-left: 1rem;"></i> تعزيز سلاسل الإمداد المحلية لتحسين المرونة.</li>
+            </ul>
+            <p></p>
+            <a href="#" class="btn more-btn">أعرف أكثر</a>
+          </div>
+
+        </div>
+
+        <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="200">
+          <img src="assets/img/features-2.png" class="img-fluid" alt="">
+        </div>
+
+      </div><!-- Features Item -->
+
+      <div class="row gy-4 justify-content-between features-item" id="usefularticles">
+
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <img src="assets/img/features-3.png" class="img-fluid" alt="">
+        </div>
+
+        <div class="col-lg-5 d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="content">
+            <h3>مقالات مفيدة</h3>
+            <p>
+              في هذا القسم، نقدم مجموعة من المقالات المفيدة التي تتعلق بصناعة النقل البحري والخدمات اللوجستية. تهدف هذه المقالات إلى تزويدك بمعلومات قيمة تساعدك في فهم التحديات والفرص في هذا المجال. يمكنك اكتشاف كيف يمكن لتقنيات الذكاء الاصطناعي والتحليل البياني تحسين كفاءة عمليات الشحن، بالإضافة إلى التعرف على المبادرات التي يمكن أن تتبناها الشركات البحرية لتقليل الانبعاثات والحفاظ على البيئة البحرية. كما سنتناول استراتيجيات فعّالة لتعزيز سلاسل الإمداد البحرية وزيادة مرونتها، مع إبقائك على اطلاع بأحدث الاتجاهات والتطورات في صناعة النقل البحري وتأثيرها على السوق العالمية. نهدف من خلال هذه المقالات إلى تزويدك بالمعرفة اللازمة لاتخاذ قرارات مستنيرة في عالم النقل البحري.
+
+
+            </p>
+            <a href="#" class="btn more-btn">أعرف أكثر</a>
+          </div>
+        </div>
+
+      </div><!-- Features Item -->
+
+    </div>
+
+  </section><!-- /Features Details Section -->
+
+
+</section>
+   <!-- /News Section -->
+
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section">
+
+      <!-- Section Title -->
+      <div class="container section-title text-center" data-aos="fade-up">
+          <h2>احصل على عرض سعر</h2>
+          <p>سعر يتناسب مع التجربة المميزة التي نقدمها.</p>
+        </div><!-- End Section Title -->
+  
+      <div class="container">
+  
+          <div class="row justify-content-center gy-4">
+  
+              <div class="col-lg-8" data-aos="zoom-in">
+                  <div class="pricing-item p-4 border rounded shadow">
+                      <h3>طلب عرض سعر</h3>
+                      <form>
+                          <div class="form-group mb-3">
+                              <label for="serviceType" class="form-label">نوع الخدمة المطلوبة</label>
+                              <input type="text" id="serviceType" class="form-control" required placeholder="أدخل نوع الخدمة">
+                          </div>
+                          <div class="form-group mb-3">
+                              <label for="shipmentDetails" class="form-label">تفاصيل الشحنة</label>
+                              <textarea id="shipmentDetails" class="form-control" required placeholder="أدخل تفاصيل الشحنة"></textarea>
+                          </div>
+                          <div class="form-group mb-3">
+                              <label for="departurePort" class="form-label">الميناء المغادر</label>
+                              <input type="text" id="departurePort" class="form-control" required placeholder="أدخل الميناء المغادر">
+                          </div>
+                          <div class="form-group mb-3">
+                              <label for="arrivalPort" class="form-label">الميناء المستقبل</label>
+                              <input type="text" id="arrivalPort" class="form-control" required placeholder="أدخل الميناء المستقبل">
+                          </div>
+                          <div class="form-group mb-4">
+                              <label for="contactMethod" class="form-label">طريقة الاتصال المفضلة</label>
+                              <select id="contactMethod" class="form-select" required>
+                                  <option value="email">البريد الإلكتروني</option>
+                                  <option value="phone">الهاتف</option>
+                              </select>
+                          </div>
+                          <button type="submit" class="cta-btn btn w-100" style="background-color: #003366; color: white; border: none;">إرسال الطلب</button>
+                      </form>
+                  </div>
+              </div><!-- End Pricing Item -->
+  
+          </div>
+  
+      </div>
+  
+  </section><!-- /Pricing Section -->
+ 
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+          <h2>آراء العملاء</h2>
+          <p>ماذا يقول عملاؤنا عنا</p>
+      </div><!-- End Section Title -->
+  
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+  
+          <div class="swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                  {
+                      "loop": true,
+                      "speed": 600,
+                      "autoplay": {
+                          "delay": 5000
+                      },
+                      "slidesPerView": "auto",
+                      "pagination": {
+                          "el": ".swiper-pagination",
+                          "type": "bullets",
+                          "clickable": true
+                      },
+                      "breakpoints": {
+                          "320": {
+                              "slidesPerView": 1,
+                              "spaceBetween": 40
+                          },
+                          "1200": {
+                              "slidesPerView": 3,
+                              "spaceBetween": 1
+                          }
+                      }
+                  }
+              </script>
+              <div class="swiper-wrapper">
+  
+                  <div class="swiper-slide">
+                      <div class="testimonial-item">
+                          <div class="stars">
+                              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                              "كانت الخدمة متميزة! شعرت أنني مُقدَّر ومُحترم كعميل. أوصي بشدة!"
+                          </p>
+                          <div class="profile mt-auto">
+                              <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                              <h3>سول جودمان</h3>
+                              <h4>الرئيس التنفيذي والمؤسس</h4>
+                          </div>
+                      </div>
+                  </div><!-- End testimonial item -->
+  
+                  <div class="swiper-slide">
+                      <div class="testimonial-item">
+                          <div class="stars">
+                              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                              "توصيل سريع ودعم عملاء رائع! سأستخدم هذه الخدمة مرة أخرى بالتأكيد."
+                          </p>
+                          <div class="profile mt-auto">
+                              <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                              <h3>سارة ويلسون</h3>
+                              <h4>مصممة</h4>
+                          </div>
+                      </div>
+                  </div><!-- End testimonial item -->
+  
+                  <div class="swiper-slide">
+                      <div class="testimonial-item">
+                          <div class="stars">
+                              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                              "تجربة رائعة! كان فريق الدعم مفيدًا جدًا وسريع الاستجابة."
+                          </p>
+                          <div class="profile mt-auto">
+                              <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                              <h3>جينا كارليس</h3>
+                              <h4>مالك متجر</h4>
+                          </div>
+                      </div>
+                  </div><!-- End testimonial item -->
+  
+                  <div class="swiper-slide">
+                      <div class="testimonial-item">
+                          <div class="stars">
+                              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                              "أوصي بشدة بهذه الخدمة! لقد تجاوزت توقعاتي في كل شيء."
+                          </p>
+                          <div class="profile mt-auto">
+                              <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                              <h3>مات براندون</h3>
+                              <h4>مستقل</h4>
+                          </div>
+                      </div>
+                  </div><!-- End testimonial item -->
+  
+                  <div class="swiper-slide">
+                      <div class="testimonial-item">
+                          <div class="stars">
+                              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                          </div>
+                          <p>
+                              "تجربة ممتازة بشكل عام. سأعود بالتأكيد للحصول على المزيد!"
+                          </p>
+                          <div class="profile mt-auto">
+                              <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                              <h3>جون لارسن</h3>
+                              <h4>رجل أعمال</h4>
+                          </div>
+                      </div>
+                  </div><!-- End testimonial item -->
+  
+              </div>
+              <div class="swiper-pagination"></div>
+          </div>
+  
+      </div>
+  
+  </section><!-- /Testimonials Section -->
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>تواصل معنا</h2>
+        <p>نحن سعداء بتواصلك معنا.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://www.google.com/maps?q=Sana'a,+Hadda" target="_blank" style="text-decoration: none; color: inherit;">
+                    <i class="bi bi-geo-alt"></i>
+                    <h3>العنوان</h3>
+                    <p>صنعاء - حدة</p>
+                </a>
+            </div>
+        </div><!-- End Info Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="300">
+                <a href="tel:+967777888999" style="text-decoration: none; color: inherit;">
+                    <i class="bi bi-telephone"></i>
+                    <h3>اتصل بنا</h3>
+                    <p>+967 777888999</p>
+                </a>
+            </div>
+        </div><!-- End Info Item -->
+
+        <div class="col-lg-3 col-md-6">
+          <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="400">
+              <a href="mailto:info@example.com" style="text-decoration: none; color: inherit;">
+                  <i class="bi bi-envelope"></i>
+                  <h3>راسلنا عبر البريد الإلكتروني</h3>
+                  <p>info@example.com</p>
+              </a>
+          </div>
+      </div><!-- End Info Item -->
+
+        <div class="row gy-4 mt-1">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d246200.32001042055!2d44.37609369592594!3d15.38298392168789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603dbd54684f731%3A0xa46b957a1482ac73!2z2LXZhti52KfYoeKAjtiMINin2YTZitmO2YXZjtmG!5e0!3m2!1sar!2s!4v1738871250486!5m2!1sar!2s frameborder="0" style="border:0; width: 100%; height: 400px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div><!-- End Google Maps -->
+
+          <div class="col-lg-6">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="400">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">تحميل</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">لقد تم إرسال رسالتك. شكرا لك!</div>
+
+                  <button type="submit">إرسال رسالة</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">آفاق المحيط</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>صنعاء - حدة</p>
+            <p class="mt-3"><strong>تلفون:</strong> <span>+967 777888999</span></p>
+            <p><strong>إيميل:</strong> <span>info@example.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4" style="margin-right:-1rem;" >
+            <a href="https://twitter.com/yourprofile" target="_blank" style="text-decoration: none; color: inherit;">
+                <i class="bi bi-twitter-x" ></i>
+            </a>
+            <a href="https://facebook.com/yourprofile" target="_blank" style="text-decoration: none; color: inherit;">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/yourprofile" target="_blank" style="text-decoration: none; color: inherit;">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank" style="text-decoration: none; color: inherit;">
+                <i class="bi bi-linkedin"></i>
+            </a>
+           
+        </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>روابط مهمة</h4>
+          <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="index-er.html#about">من نحن</a></li>
+            <li><a href="index-er.html#features">مميزتنا</a></li>
+            <li><a href="index-er.html#services">خدمتنا</a></li>
+            <li><a href="index-er.html#pricing">السعر</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>خدماتنا</h4>
+          <ul>
+            <li><a href="#">الشحن البحري</a></li>
+            <li><a href="#">التفريغ والمناولة</a></li>
+            <li><a href="#"> التوكيلات الملاحية </a></li>
+            <li><a href="#">التخليص الجمركي </a></li>
+            <li><a href="#"> التخزين والتوزيع </a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>نشرتنا الإخبارية</h4>
+          <p>اشترك في النشرة الإخبارية لدينا للحصول على أحدث الأخبار حول منتجاتنا وخدماتنا!</p>
+          <form action="forms/newsletter.php" method="post" class="php-email-form">
+            <div class="newsletter-form"><input type="email" name="email"><input type="submit" value="Subscribe"></div>
+            <div class="loading">تحميل</div>
+            <div class="error-message"></div>
+            <div class="sent-message">لقد تم إرسال طلب الاشتراك الخاص بك. شكرا لك!/div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<a href="https://wa.me/1234567890" id="whatApp" class="whatApp d-flex align-items-center justify-content-center active">
+    <i class="bi bi-whatsapp"></i>
+</a>
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
